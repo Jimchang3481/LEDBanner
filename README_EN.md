@@ -1,45 +1,55 @@
 <p align="center">
-<img width="200" src="https://github.com/Jimchang3481/MarqueeApp/blob/master/screenshots/appicon/appicon.png" alt="LED Banner Logo">
+  <img width="160" src="screenshots/appicon/appicon.png" alt="LED Banner Logo">
 </p>
-<h1 align="center">LED Banner </h1>
-<h2 align="center">A modern marquee application developed for the Android platform using Kotlin and Jetpack Compose. This project offers highly customizable dynamic text effects with an intuitive UI interface.</h2>
 
-# 📱 Key Features
-This application provides comprehensive customization options for your LED Banner, allowing users to create dynamic text tailored for various scenarios (e.g., concert cheering, event announcements):
+<h1 align="center">LED Banner</h1>
 
-* **📐 Font Customization**: Real-time adjustments for font size, weight, and scrolling direction, ensuring optimal readability on all screen sizes.
+<p align="center">
+  An ad-free Android marquee application built with Kotlin and Jetpack Compose.<br>
+  Designed with Material 3 and a zero-recomposition high-refresh-rate rendering engine, offering customizable typography, visual effects, background image framing, freehand drawing, and local JSON backup without requiring network access.
+</p>
 
-* **⚡ Speed Control**: Easily toggle between smooth, slow, or high-speed scrolling.
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-10%2B%20(API%2029)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 10+">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+</p>
 
-* **🎨 Color Customization**: Full palette support with preset options, including dynamic font color changes and text blinking effects.
+---
 
-* **🔄 Live Preview**: Instant visual feedback; any modifications (text, color, speed) are reflected in real-time.
+## 📱 Key Features
 
-* **🕹️ Preset Management**: Save your favorite marquee parameter combinations (including text content and scrolling speed) to build your own personal preset list.
+* **✍️ Typography & Custom Fonts**: Continuous font size and letter spacing sliders, customizable quick emoji bar, built-in font styles, and support for importing local `.ttf` / `.otf` font files.
+* **🎨 Visual Effects & Freehand Drawing**: Includes neon glow, text outline, seamless rainbow gradient, round and square dot-matrix filters, and an interactive drawing canvas with pen, highlighter, eraser, and lasso deletion.
+* **🖼️ Custom Backgrounds & Flowing Light**: Supports solid colors, gradients, smooth pulse transitions, and custom background images with interactive pan/zoom framing and dim overlay; flowing border light adapts to preview and hardware screen corners.
+* **⚡ Playback & Fullscreen Controls**: Four scroll modes (right-to-left, left-to-right, bounce, static), smooth text blinking, and horizontal mirroring; fullscreen mode provides keep-screen-on, auto max brightness, configurable exit gestures, and a floating quick-control overlay.
+* **📚 Library & JSON Backup**: Includes localized templates, collapsible aspect-matched preview cards, one-tap direct fullscreen playback, pinning, search, and long-press drag reordering; export and restore settings, saved items, and embedded background images via JSON.
+* **🌐 Localization & Interface**: Instant switching across Traditional Chinese, Simplified Chinese, English, Japanese, Korean, and system default; features a floating navigation bar, Edge-to-Edge vertical fade transitions, AMOLED pure black mode, dynamic color, predictive back gesture, and Android 13+ themed monochrome icon.
 
-# 🛠️ Tech Stack \& Architecture
+---
 
-* **Language**：![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-*  **Version Control**：![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-* **UI Framework**：Jetpack Compose
+## 🛠️ Tech Stack & Requirements
+
+* **Language**: ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+* **UI Framework**: ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) (Material 3)
+* **Version Control**: ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+* **OS Requirement**: Android 10 (API 29) or higher (`compileSdk 37` / `targetSdk 37`)
+* **Privacy & Permissions**: Declares no internet permission; all settings, imported fonts, images, and saved items are stored locally on the device.
+
+---
 
 ## 📸 Screenshots & Feature Showcase
 
-### Main Dashboard
-
-| Main Dashboard | Dashboard 2 | Save Presets | App Settings |  
+| Content Settings | Style Settings | Saved & Templates | App Settings |
 | :---: | :---: | :---: | :---: |
-| ![Main](screenshots/feature_marquee_1.png) | ![Main2](screenshots/feature_marquee_2.png) | ![Save](screenshots/function_save_preset.png) | ![Settings](screenshots/page_app_settings.png) |
+| ![Content](screenshots/feature_marquee_1.png) | ![Style](screenshots/feature_marquee_2.png) | ![Saved](screenshots/function_save_preset.png) | ![Settings](screenshots/page_app_settings.png) |
 
-# 🚀 Development Approach: AI-Assisted
+---
 
-Developed using an AI-Assisted Development workflow. As the developer, I managed the core feature design, UI interaction logic, and system architecture, while leveraging AI tools for code construction, refactoring, and bug fixing.
+## 🤖 Development Approach
 
-* **Prompt Engineering**: Decomposed Compose state management into specific logic requirements, using high-precision prompts to guide AI in generating UI code.
+This project was built using an **AI-Assisted Development** workflow:
 
-* **Rapid Prototyping**: Utilized AI for rapid technical validation, allowing me to focus on user experience and feature completeness.
-
-* **Debugging & Refactoring**: Actively reviewed AI-generated code to ensure it aligns with the project's architecture and standards.
+Core architecture, feature design, and on-device testing were led by the developer, with code implementation and refactoring assisted by Gemini.
 
 [**回到繁體中文版本**](README.md)
-
