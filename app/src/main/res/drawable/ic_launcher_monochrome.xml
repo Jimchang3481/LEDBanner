@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        Android 13+ Material You Themed Monochrome Icon
+        Based on the 4-bar marquee logo, optically centered at (54, 54)
+        strictly within the 66dp adaptive icon safe zone (x: 26..82, y: 43.5..60.5).
+    -->
+
+    <!-- Top-right subtle accent bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.40"
+        android:pathData="M66.2,43.5h14.6a1.2,1.2 0 0,1 1.2,1.2v3.1a1.2,1.2 0 0,1 -1.2,1.2h-14.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.1a1.2,1.2 0 0,1 1.2,-1.2z" />
+
+    <!-- Bottom-left leading bright bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="1.0"
+        android:pathData="M27.2,55.0h14.6a1.2,1.2 0 0,1 1.2,1.2v3.1a1.2,1.2 0 0,1 -1.2,1.2h-14.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.1a1.2,1.2 0 0,1 1.2,-1.2z" />
+
+    <!-- Bottom-middle trailing bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.78"
+        android:pathData="M46.7,55.0h14.6a1.2,1.2 0 0,1 1.2,1.2v3.1a1.2,1.2 0 0,1 -1.2,1.2h-14.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.1a1.2,1.2 0 0,1 1.2,-1.2z" />
+
+    <!-- Bottom-right trailing bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.58"
+        android:pathData="M66.2,55.0h14.6a1.2,1.2 0 0,1 1.2,1.2v3.1a1.2,1.2 0 0,1 -1.2,1.2h-14.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.1a1.2,1.2 0 0,1 1.2,-1.2z" />
+</vector>
