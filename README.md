@@ -42,7 +42,7 @@
 
 | 跑馬燈內容設定 | 跑馬燈外觀設定 | 收藏與範本 | App 設定 |
 | :---: | :---: | :---: | :---: |
-| ![內容設定](screenshots/feature_marquee_1.png) | ![外觀設定](screenshots/feature_marquee_2.png) | ![收藏與範本](screenshots/function_save_preset.png) | ![App 設定](screenshots/page_app_settings.png) |
+| ![內容設定](screenshots/marquee_content.png) | ![外觀設定](screenshots/marquee_style.png) | ![收藏與範本](screenshots/saved_library.png) | ![App 設定](screenshots/app_settings.png) |
 
 ---
 

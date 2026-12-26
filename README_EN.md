@@ -42,7 +42,7 @@
 
 | Content Settings | Style Settings | Saved & Templates | App Settings |
 | :---: | :---: | :---: | :---: |
-| ![Content](screenshots/feature_marquee_1.png) | ![Style](screenshots/feature_marquee_2.png) | ![Saved](screenshots/function_save_preset.png) | ![Settings](screenshots/page_app_settings.png) |
+| ![Content](screenshots/marquee_content.png) | ![Style](screenshots/marquee_style.png) | ![Saved](screenshots/saved_library.png) | ![Settings](screenshots/app_settings.png) |
 
 ---
 
