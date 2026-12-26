@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Android-10%2B%20(API%2029)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 10+">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License">
 </p>
 
 ---
@@ -51,5 +52,11 @@
 本專案於開發過程中採用 **AI 輔助開發**：
 
 核心架構、功能規劃與實機測試由開發者主導，程式碼撰寫與重構部分由 Gemini 協作完成。
+
+---
+
+## 📄 授權條款
+
+本專案採 [MIT License](LICENSE) 釋出。
 
 [**切換英文**](README_EN.md)

@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Android-10%2B%20(API%2029)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 10+">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License">
 </p>
 
 ---
@@ -51,5 +52,11 @@
 This project was built using an **AI-Assisted Development** workflow:
 
 Core architecture, feature design, and on-device testing were led by the developer, with code implementation and refactoring assisted by Gemini.
+
+---
+
+## 📄 License
+
+This project is released under the [MIT License](LICENSE).
 
 [**回到繁體中文版本**](README.md)
